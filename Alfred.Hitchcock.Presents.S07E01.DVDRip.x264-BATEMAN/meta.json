@@ -1,0 +1,20 @@
+{
+  "title": "Alfred.Hitchcock.Presents.S07E01.DVDRip.x264-BATEMAN",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Alfred.Hitchcock.Presents.S07E01.DVDRip.x264-BATEMAN.mkv",
+  "segmentTime": 9,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "Alfred.Hitchcock.Presents.S07E01.DVDRip.x264-BATEMAN.srt",
+      "cues": 423,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T20:59:21Z"
+}
