@@ -1,0 +1,20 @@
+{
+  "title": "Alfred.Hitchcock.Presents.S06E37.Make.My.Death.Red.DVDRip.x264-HANDJOB",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Alfred.Hitchcock.Presents.S06E37.Make.My.Death.Red.DVDRip.x264-HANDJOB.mkv",
+  "segmentTime": 9,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "Alfred.Hitchcock.Presents.S06E37.Make.My.Death.Red.DVDRip.x264-HANDJOB.srt",
+      "cues": 433,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T20:51:31Z"
+}
